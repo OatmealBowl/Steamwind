@@ -1,0 +1,16 @@
+title: "[Steamwind] "
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: "What changed?"
+      description: "Name the affected versions and who should take action."
+    validations:
+      required: true
+  - type: textarea
+    id: advice
+    attributes:
+      label: "What should readers do?"
+      description: "Give any save precautions, recovery steps and the official release or incident link."
+    validations:
+      required: true

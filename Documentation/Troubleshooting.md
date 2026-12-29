@@ -1,0 +1,35 @@
+# First steam and troubleshooting
+
+## If the launch is missing
+
+**Keep valued careers closed while diagnosing a problem.** Check the [installation paths](Installation.md), [compatibility](Compatibility.md) and the newest `BepInEx/LogOutput.log` first.
+
+| Symptom | What to check |
+| --- | --- |
+| No fresh log | Check the Windows x64 BepInEx 5 package, `winhttp.dll` and `doorstop_config.ini` beside `Sailwind.exe`. Use the [loader guide](https://docs.bepinex.dev/articles/user_guide/installation/index.html). |
+| No plugin messages | Look for an extra folder such as `BepInEx/BepInEx` or `BepInEx/plugins/BepInEx`. Extract the archives outside the game and copy just the provided top-level BepInEx folder to the game root. |
+| Missing Steamwind dependency | Check for `Loading [Steamwind: Steam Engine Framework 0.6.0]` and `Steamwind API 1 ready` before `Loading [Puffin 0.6.0]`. A loading line alone does not prove successful initialization. |
+| Duplicate versions or legacy conflict | Close the game. Search all plugin subfolders for `Steamwind.dll`, `Puffin.dll`, `Puffin.bin` and `FirstLight.dll`. Keep one matched pair, with the bank beside Puffin.dll. Move older product folders and the legacy plugin outside the loader. |
+| Missing bank, slot conflict or interface failure | Quit without saving. Verify the ZIP checksums, full product folders, game build and required versions. Test the matched pair in a fresh disposable slot. |
+| Good log but no ship | Steamwind alone provides machinery. Puffin is a separate plugin. Check both quays at **Siren Song** in Aestrin, especially if a starter occupies the usual berth. Visit **Fort Aestrin** for refits. |
+| Stalled start or missing items | Stop without saving. Preserve the affected files. Check for missing mods and restore the matching backup. Large mod collections can start slowly. Isolate additional mods on fresh test careers only. |
+
+## From cold to slow ahead
+
+1. With **90 gold**, use **F** on the green sale board. Save, quit and check that ownership and stores return on reload. Leave both lines fast, the red stop closed and the reverser neutral.
+2. Go down the starboard steps. Aim for **150–160 kg** in the boiler. With empty hands hold **F** on the pump beside the glass for 1.1 seconds. Keep aiming, then release. A full stroke transfers 9 L from reserve. Repeat as needed.
+3. Fully open the fire door. Stand near the bunker to reach the shovel. Use **F** on the bunker, then on the firebox. Give the empty grate six 2 kg loads. Rack the shovel.
+4. Tap **F** repeatedly on the draught below the door until **100%**. Press the red striker. Check for flame, shut the door and allow several minutes for **5–6 bar**.
+5. Tap **R** twice on the draught for **65%**. Bring the fire back to 10–12 kg. Check water and stow the shovel. Close the door and engine grating.
+6. Check clearance, stow the anchor and release both lines. Face the three levers to port of the wheel. Use **F** on the right red stop to open it. Tap **F** on the middle reverser for ahead and once on the left regulator for 25%. Use **F** on the wheel, then **A/D** to steer.
+7. Check the grate and both water readings about every four real minutes, sooner under load. **R** reduces the regulator. Before reversing, close it, select neutral and wait for zero RPM. **Backspace** isolates steam aboard. The launch still coasts. Shut the draught separately.
+
+If the engine will not turn, check the stop after loading, direction, regulator, pressure and water. Below 64 kg, pump immediately. At 32 kg the fire and drive cut out. Replenish reserve, pump above 64 kg and relight. Boiler water is for machinery only.
+
+**Overboard** · Swim clear and approach the starboard ladder beside the wheelhouse, forward of the nameboard. Aim between the uprights and use **Board Puffin**. Read the fee and cargo warning before accepting the game’s Recover Boat option.
+
+## Preferences and help
+
+Open **F8** when moored. Time continues. Use **Save & close** and save the career separately. Puffin creates `BepInEx/config/net.steampacket.puffin.cfg`. The framework needs no player settings file. To reset Puffin preferences, close the game, back up and move only that file outside the installation, then restart. Restore the copy to undo the reset.
+
+If the issue persists, use [Puffin Issues](https://github.com/Sopwall/Puffin/issues) or [Steamwind Issues](https://github.com/Sopwall/Steamwind/issues). Include exact versions, installation method, mods, steps, expected and observed results. Attachments are optional. Remove private paths, user names and account details before sharing. Never uninstall to troubleshoot an owned ship. See [withdrawal](Withdrawal.md).

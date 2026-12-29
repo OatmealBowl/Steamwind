@@ -1,0 +1,217 @@
+{
+  "Api": 1,
+  "Id": "example.works.eider",
+  "Scene": 241,
+  "Slots": 1,
+  "Schema": 1,
+  "Name": "Eider",
+  "Port": "Siren Song",
+  "Price": 1,
+  "Length": 6.8,
+  "Beam": 2.4,
+  "Lightship": 1872,
+  "SurfaceCondenser": false,
+  "FeedDrive": false,
+  "Mounts": [
+    {
+      "Id": "vertical",
+      "X": 0,
+      "Y": 0.38,
+      "Z": 0.46
+    },
+    {
+      "Id": "cylinder",
+      "X": 0,
+      "Y": 0.38,
+      "Z": -0.49
+    },
+    {
+      "Id": "tiller",
+      "X": 0,
+      "Y": 0.84,
+      "Z": -2.8
+    },
+    {
+      "Id": "screw",
+      "X": 0,
+      "Y": -0.315,
+      "Z": -2.5
+    },
+    {
+      "Id": "controls",
+      "X": 0,
+      "Y": 1.05,
+      "Z": -0.98
+    },
+    {
+      "Id": "instrument",
+      "X": 0,
+      "Y": 1.49,
+      "Z": -0.98
+    }
+  ],
+  "Equipment": [
+    {
+      "Id": "rudder",
+      "Kind": "steering",
+      "Mount": "tiller",
+      "Mass": 3,
+      "Price": 0
+    },
+    {
+      "Id": "panel",
+      "Kind": "control",
+      "Mount": "controls",
+      "Mass": 2,
+      "Price": 0
+    },
+    {
+      "Id": "dynamometer",
+      "Kind": "instrument",
+      "Mount": "instrument",
+      "Mass": 4,
+      "Price": 0
+    },
+    {
+      "Id": "furnace",
+      "Kind": "boiler",
+      "Mount": "vertical",
+      "Mass": 286,
+      "Price": 0
+    },
+    {
+      "Id": "driver",
+      "Kind": "engine",
+      "Mount": "cylinder",
+      "Mass": 136,
+      "Price": 0
+    },
+    {
+      "Id": "rotor",
+      "Kind": "propeller",
+      "Mount": "screw",
+      "Mass": 9,
+      "Price": 0
+    }
+  ],
+  "Probes": [
+    {
+      "X": -0.84,
+      "Y": -0.225,
+      "Z": -2.75,
+      "Weight": 1
+    },
+    {
+      "X": 0.84,
+      "Y": -0.225,
+      "Z": -2.75,
+      "Weight": 1
+    },
+    {
+      "X": -0.84,
+      "Y": -0.225,
+      "Z": -1.65,
+      "Weight": 1
+    },
+    {
+      "X": 0.84,
+      "Y": -0.225,
+      "Z": -1.65,
+      "Weight": 1
+    },
+    {
+      "X": -0.84,
+      "Y": -0.225,
+      "Z": -0.55,
+      "Weight": 1
+    },
+    {
+      "X": 0.84,
+      "Y": -0.225,
+      "Z": -0.55,
+      "Weight": 1
+    },
+    {
+      "X": -0.84,
+      "Y": -0.225,
+      "Z": 0.55,
+      "Weight": 1
+    },
+    {
+      "X": 0.84,
+      "Y": -0.225,
+      "Z": 0.55,
+      "Weight": 1
+    },
+    {
+      "X": -0.84,
+      "Y": -0.225,
+      "Z": 1.65,
+      "Weight": 1
+    },
+    {
+      "X": 0.84,
+      "Y": -0.225,
+      "Z": 1.65,
+      "Weight": 1
+    },
+    {
+      "X": -0.84,
+      "Y": -0.225,
+      "Z": 2.75,
+      "Weight": 1
+    },
+    {
+      "X": 0.84,
+      "Y": -0.225,
+      "Z": 2.75,
+      "Weight": 1
+    }
+  ],
+  "Boiler": {
+    "Version": 1,
+    "Bunker": 20,
+    "Scoop": 1,
+    "Box": 8,
+    "FeedTank": 72,
+    "Stroke": 3,
+    "Capacity": 56,
+    "Fill": 42,
+    "Warning": 19,
+    "Critical": 10,
+    "BurnRate": 0.0115,
+    "HeatingValue": 25000,
+    "Efficiency": 0.72,
+    "CokingTime": 7,
+    "BedScale": 0.6,
+    "FireLag": 5,
+    "Metal": 58,
+    "Specific": 4.18,
+    "Latent": 2000,
+    "Volume": 0.31,
+    "Gas": 0.00462,
+    "Boiling": 100,
+    "Slope": 12,
+    "Exchange": 0.035,
+    "Leak": 0.14,
+    "Open": 7,
+    "Close": 5.8,
+    "Vent": 0.24,
+    "Useful": 1.5,
+    "Normal": 5,
+    "Minimum": 0.7,
+    "Rated": 5.8,
+    "Torque": 220,
+    "Admission": 0.0034,
+    "Idle": 0.015,
+    "WorkLimit": 0.065,
+    "Inertia": 8,
+    "Drag": 0.7,
+    "Brake": 8,
+    "Pitch": 0.17,
+    "Prop": 13,
+    "Churn": 0.024,
+    "Step": 0.008
+  },
+  "Description": "Twin-pontoon survey boat with a direct-drive centre screw and a bridge dynamometer."
+}

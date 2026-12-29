@@ -1,0 +1,67 @@
+name: "Steamwind bug report"
+description: "Report a runtime, dependency, API or SDK problem."
+title: "[Steamwind] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "If a save is affected, stop without saving again. Keep all originals. Only repeat the steps on a disposable career. This report is public."
+  - type: input
+    id: product
+    attributes:
+      label: "Steamwind and SDK versions"
+      description: "Check the ZIP names or loader log. Include the vessel and its version if known. Write unknown when unsure."
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: "Sailwind, BepInEx and system versions"
+      description: "Include the game build and operating system if known."
+    validations:
+      required: true
+  - type: dropdown
+    id: installation
+    attributes:
+      label: "How did you install?"
+      options:
+        - "Official Puffin bundle"
+        - "Separate ZIPs"
+        - "Steamwind runtime alone"
+        - "Developer kit or example build"
+        - "Other or unsure"
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: "Other mods and dependencies"
+      description: "Include relevant names and versions or write none. Mention any nonstandard installation steps."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce"
+      description: "Include a minimal setup, example name and API version where relevant."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected behaviour"
+      description: "What should have happened?"
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: "Observed behaviour"
+      description: "What happened instead? Mention any error message or risk to saves."
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: "Optional diagnostics"
+      description: "Review logs and screenshots first. Remove account names, personal paths, credentials and other private details. Share a short excerpt or redacted attachment only. Keep save files private."

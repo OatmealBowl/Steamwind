@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="160" viewBox="0 0 640 160" role="img">
+<title>Eider · original Steamwind SDK livery study</title>
+<g stroke="#dba958" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 62H220Q254 62 269 35M371 35Q386 62 420 62H632M8 98H220Q254 98 269 125M371 125Q386 98 420 98H632"/>
+<path stroke-width="2" d="M30 72H210L232 80L210 88H30M610 72H430L408 80L430 88H610"/>
+<circle cx="320" cy="80" r="68" fill="#103339"/><circle cx="320" cy="80" r="60" stroke-width="2"/>
+<path fill="#fbedd2" d="M273 75L320 84Q307 43 333 48Q340 49 346 61L365 69L344 71Q359 99 318 105Q286 104 273 75Z"/><path stroke="#103339" d="M314 84L289 81Q307 102 326 89"/><circle cx="334" cy="59" r="3" fill="#103339" stroke="none"/>
+</g></svg>

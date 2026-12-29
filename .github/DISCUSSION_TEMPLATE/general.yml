@@ -1,0 +1,17 @@
+title: "[Steamwind] "
+body:
+  - type: markdown
+    attributes:
+      value: "Use Issues for bugs or a specific feature request. Keep personal details out of public posts."
+  - type: textarea
+    id: question
+    attributes:
+      label: "What are you working on?"
+      description: "Describe your question and anything you have already tried."
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: "Details that might help"
+      description: "Mention game, runtime, API and kit versions if relevant."

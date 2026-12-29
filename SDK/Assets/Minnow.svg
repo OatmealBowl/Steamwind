@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="160" viewBox="0 0 640 160" role="img">
+<title>Minnow · original Steamwind SDK livery study</title>
+<g stroke="#dba958" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 62H220Q254 62 269 35M371 35Q386 62 420 62H632M8 98H220Q254 98 269 125M371 125Q386 98 420 98H632"/>
+<path stroke-width="2" d="M30 72H210L232 80L210 88H30M610 72H430L408 80L430 88H610"/>
+<circle cx="320" cy="80" r="68" fill="#103339"/><circle cx="320" cy="80" r="60" stroke-width="2"/>
+<path fill="#fbedd2" d="M277 58L295 71Q328 44 361 80Q330 115 295 89L277 102L282 80Z"/><path d="M304 63L314 48L337 59M304 96L320 111L329 100M301 81H329"/><circle cx="343" cy="77" r="4" fill="#103339" stroke="none"/>
+</g></svg>

@@ -1,0 +1,135 @@
+{
+  "Api": 1,
+  "Scene": 240,
+  "Slots": 1,
+  "Schema": 1,
+  "Id": "example.works.courier",
+  "Name": "Courier",
+  "Author": "Example Works",
+  "Port": "Siren Song",
+  "Price": 30,
+  "Length": 8,
+  "Beam": 2.2,
+  "Lightship": 2500,
+  "Mounts": [
+    {
+      "Id": "stove",
+      "Y": 0.38,
+      "Z": 0.6
+    },
+    {
+      "Id": "helm",
+      "Y": 0.85,
+      "Z": -3.2
+    },
+    {
+      "Id": "gear",
+      "Y": 0.38,
+      "Z": -0.6
+    }
+  ],
+  "Equipment": [
+    {
+      "Id": "lever",
+      "Kind": "control",
+      "Mount": "gear",
+      "Mass": 3,
+      "Price": 0
+    }
+  ],
+  "Probes": [
+    {
+      "X": -0.57,
+      "Y": -0.251,
+      "Z": -2.6,
+      "Weight": 0.7
+    },
+    {
+      "X": 0.57,
+      "Y": -0.251,
+      "Z": -2.6,
+      "Weight": 0.7
+    },
+    {
+      "X": -0.76,
+      "Y": -0.251,
+      "Z": -0.9,
+      "Weight": 1
+    },
+    {
+      "X": 0.76,
+      "Y": -0.251,
+      "Z": -0.9,
+      "Weight": 1
+    },
+    {
+      "X": -0.76,
+      "Y": -0.251,
+      "Z": 0.9,
+      "Weight": 1
+    },
+    {
+      "X": 0.76,
+      "Y": -0.251,
+      "Z": 0.9,
+      "Weight": 1
+    },
+    {
+      "X": -0.57,
+      "Y": -0.251,
+      "Z": 2.6,
+      "Weight": 0.7
+    },
+    {
+      "X": 0.57,
+      "Y": -0.251,
+      "Z": 2.6,
+      "Weight": 0.7
+    }
+  ],
+  "Boiler": {
+    "Version": 1,
+    "Bunker": 32,
+    "Scoop": 1,
+    "Box": 10,
+    "FeedTank": 110,
+    "Stroke": 4,
+    "Capacity": 72,
+    "Fill": 55,
+    "Warning": 22,
+    "Critical": 12,
+    "BurnRate": 0.014,
+    "HeatingValue": 25000,
+    "Efficiency": 0.72,
+    "CokingTime": 8,
+    "BedScale": 0.7,
+    "FireLag": 6,
+    "Metal": 76,
+    "Specific": 4.18,
+    "Latent": 2000,
+    "Volume": 0.4,
+    "Gas": 0.00462,
+    "Boiling": 100,
+    "Slope": 12,
+    "Exchange": 0.04,
+    "Leak": 0.16,
+    "Open": 7,
+    "Close": 5.8,
+    "Vent": 0.28,
+    "Useful": 1.5,
+    "Normal": 5,
+    "Minimum": 0.7,
+    "Rated": 5.8,
+    "Torque": 280,
+    "Admission": 0.0041,
+    "Idle": 0.017,
+    "WorkLimit": 0.065,
+    "Inertia": 10,
+    "Drag": 0.8,
+    "Brake": 9,
+    "Pitch": 0.2,
+    "Prop": 15,
+    "Churn": 0.026,
+    "Step": 0.008
+  }
+}
