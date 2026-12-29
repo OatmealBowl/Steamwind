@@ -6,7 +6,7 @@
 
 I built Steamwind to run the engine aboard Puffin. If you’ve got a steamship in mind, you can use the same machinery. You choose the hull, fittings and controls. Steamwind handles the fire, boiler, engine and thrust at the screw.
 
-**Just want to sail Puffin?** [Get the Puffin bundle](https://github.com/OatmealBowl/Puffin/releases/download/v0.6.0/Puffin-Bundle-0.6.0.zip). It already includes Steamwind. Skip the two separate downloads below.
+**Just want to sail Puffin?** [Get the Puffin bundle](https://github.com/OatmealBowl/Puffin/releases/download/v0.6.1/Puffin-Bundle-0.6.1.zip). It already includes Steamwind. Skip the two separate downloads below.
 
 ## Choose a download
 
