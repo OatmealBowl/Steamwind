@@ -1,10 +1,10 @@
 # Steamwind · API 1
 
-**Steamwind 0.6.0 · Public Beta · Sopwall**
+**Steamwind 0.6.0 · Public Beta · OatmealBowl**
 
 Steamwind 0.6.0 is a BepInEx 5 library for original steam vessels. Installing it alone registers no boats. A vessel plugin supplies its definition and geometry. The framework provides a boiler simulation, validated registration, native hull construction, propulsion, ownership and an optional single-screw save lifecycle. No Puffin model, purchase, supply pack or client code ships inside Steamwind. Treat API 1 as a beta interface.
 
-Get Steamwind-SDK-0.6.0.zip separately from the [GitHub release](https://github.com/Sopwall/Steamwind/releases/tag/v0.6.0). Extract it away from the game for the launch template, TV-01 Minnow, Eider, offline tests, measurement tools and authoring guides. The reference assembly is the runtime’s own `BepInEx/plugins/Steamwind/Steamwind.dll`. The SDK contains no second copy. The snippets here can also be used on their own.
+Get Steamwind-SDK-0.6.0.zip separately from the [GitHub release](https://github.com/OatmealBowl/Steamwind/releases/tag/v0.6.0). Extract it away from the game for the launch template, TV-01 Minnow, Eider, offline tests, measurement tools and authoring guides. The reference assembly is the runtime’s own `BepInEx/plugins/Steamwind/Steamwind.dll`. The SDK contains no second copy. The snippets here can also be used on their own.
 
 ## Compatibility and scope
 
@@ -18,7 +18,7 @@ Get Steamwind-SDK-0.6.0.zip separately from the [GitHub release](https://github.
 
 API 1 began in 0.4 with the registry, native hull and machinery networks. Version 0.5 added the single-screw launch lifecycle and native world-shift handling. Version 0.6 retains API 1 and adds Eider, the separate developer kit and stricter reference checks. No API 1 members are marked deprecated in this kit. The beta practice is to document replacements in the changelog and mark obsolete members in code where practical. Check for compiler warnings, rebuild against the target assembly and run a cold restart test before upgrading. An incompatible definition contract requires a new API number.
 
-Declare Steamwind 0.6.0 separately. Free independent ships and extensions can be closed source. Credit Steamwind in your docs and link to the [release](https://github.com/Sopwall/Steamwind/releases/tag/v0.6.0). Ask Sopwall before paid use of Steamwind. The separate SDK includes the permissions and file map. Code examples here use MIT.
+Declare Steamwind 0.6.0 separately. Free independent ships and extensions can be closed source. Credit Steamwind in your docs and link to the [release](https://github.com/OatmealBowl/Steamwind/releases/tag/v0.6.0). Ask OatmealBowl before paid use of Steamwind. The separate SDK includes the permissions and file map. Code examples here use MIT.
 
 ## Build a launch
 

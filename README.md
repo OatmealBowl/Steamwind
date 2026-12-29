@@ -6,16 +6,16 @@
 
 I built Steamwind to run the engine aboard Puffin. If you’ve got a steamship in mind, you can use the same machinery. You choose the hull, fittings and controls. Steamwind handles the fire, boiler, engine and thrust at the screw.
 
-**Just want to sail Puffin?** [Get the Puffin bundle](https://github.com/Sopwall/Puffin/releases/download/v0.6.0/Puffin-Bundle-0.6.0.zip). It already includes Steamwind. Skip the two separate downloads below.
+**Just want to sail Puffin?** [Get the Puffin bundle](https://github.com/OatmealBowl/Puffin/releases/download/v0.6.0/Puffin-Bundle-0.6.0.zip). It already includes Steamwind. Skip the two separate downloads below.
 
 ## Choose a download
 
 | File | Who needs it |
 | --- | --- |
-| [Steamwind-0.6.0.zip](https://github.com/Sopwall/Steamwind/releases/download/v0.6.0/Steamwind-0.6.0.zip) | Players whose vessel needs Steamwind and developers building against it. The runtime alone adds no ship. |
-| [Steamwind-SDK-0.6.0.zip](https://github.com/Sopwall/Steamwind/releases/download/v0.6.0/Steamwind-SDK-0.6.0.zip) | Shipbuilders. Get the runtime above too. The SDK contains a template, examples, tools and guides. |
+| [Steamwind-0.6.0.zip](https://github.com/OatmealBowl/Steamwind/releases/download/v0.6.0/Steamwind-0.6.0.zip) | Players whose vessel needs Steamwind and developers building against it. The runtime alone adds no ship. |
+| [Steamwind-SDK-0.6.0.zip](https://github.com/OatmealBowl/Steamwind/releases/download/v0.6.0/Steamwind-SDK-0.6.0.zip) | Shipbuilders. Get the runtime above too. The SDK contains a template, examples, tools and guides. |
 
-[Release notes](https://github.com/Sopwall/Steamwind/releases/tag/v0.6.0) · [Checksums](https://github.com/Sopwall/Steamwind/releases/download/v0.6.0/SHA256SUMS.txt) · [Installation](Documentation/Installation.md) · [Updating](Documentation/Compatibility.md)
+[Release notes](https://github.com/OatmealBowl/Steamwind/releases/tag/v0.6.0) · [Checksums](https://github.com/OatmealBowl/Steamwind/releases/download/v0.6.0/SHA256SUMS.txt) · [Installation](Documentation/Installation.md) · [Updating](Documentation/Compatibility.md)
 
 GitHub’s source archives omit the runtime.
 
@@ -41,12 +41,12 @@ API 1 covers registration, hull construction, controls, propulsion and effects. 
 
 Free vessels, custom instruments and independent patches are welcome, including closed-source projects. List Steamwind as a separate dependency and leave its DLL out of your download. Credit it and link to the original release in your documentation. A short line like this works.
 
-> Powered by [Steamwind](https://github.com/Sopwall/Steamwind/releases/tag/v0.6.0), a steam propulsion framework for Sailwind by Sopwall.
+> Powered by [Steamwind](https://github.com/OatmealBowl/Steamwind/releases/tag/v0.6.0), a steam propulsion framework for Sailwind by OatmealBowl.
 
 The runtime is permanently free and its source stays private. Optional donations are fine if everyone can get the full project for free. Ask me first for paid projects or to distribute a modified framework. The [SDK file map](SDK/FILE-LICENCES.json) identifies the MIT-licensed examples, separate artwork and optional GPL Blender helper. Keep their respective notices. [Permissions](LICENSE.md) · [Acknowledgements and third-party notices](THIRD-PARTY-NOTICES.md)
 
-If something goes wrong, try [troubleshooting](Documentation/Troubleshooting.md) or [open an issue](https://github.com/Sopwall/Steamwind/issues/new/choose). Remove personal details from logs first. Support is voluntary and there’s no automatic telemetry. I’d love to see what you launch.
+If something goes wrong, try [troubleshooting](Documentation/Troubleshooting.md) or [open an issue](https://github.com/OatmealBowl/Steamwind/issues/new/choose). Remove personal details from logs first. Support is voluntary and there’s no automatic telemetry. I’d love to see what you launch.
 
-[Changes](CHANGELOG.md) · [Ideas for later](ROADMAP.md) · [Contributing](CONTRIBUTING.md) · [Discussions](https://github.com/Sopwall/Steamwind/discussions)
+[Changes](CHANGELOG.md) · [Ideas for later](ROADMAP.md) · [Contributing](CONTRIBUTING.md) · [Discussions](https://github.com/OatmealBowl/Steamwind/discussions)
 
-*An unofficial Sailwind mod by Sopwall. No endorsement by Raw Lion Workshop.*
+*An unofficial Sailwind mod by OatmealBowl. No endorsement by Raw Lion Workshop.*

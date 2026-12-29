@@ -1,10 +1,10 @@
 # Credits and independent software
 
-Sopwall · 0.6.0
+OatmealBowl · 0.6.0
 
 This is an unofficial [Sailwind](https://store.steampowered.com/app/1764530/Sailwind/) mod. No endorsement by Raw Lion Workshop, the tool authors or the recordists is implied.
 
-[Project credits](https://github.com/Sopwall/Steamwind/blob/v0.6.0/THIRD-PARTY-NOTICES.md)
+[Project credits](https://github.com/OatmealBowl/Steamwind/blob/main/THIRD-PARTY-NOTICES.md)
 
 ## Installed separately
 

@@ -1,6 +1,6 @@
 # Blender marker helper
 
-Copyright 2026 Sopwall · GPL-3.0-or-later
+Copyright 2026 OatmealBowl · GPL-3.0-or-later
 
 The optional [marker script](../Tools/Markers.py) is the complete editable source. It uses the Blender Python API and Python’s standard library. You can build a ship without Blender.
 
@@ -12,4 +12,4 @@ Keep the copyright, licence and warranty notices with the source. Include the fu
 
 The framework and artwork permissions don’t limit your GPL rights. Running the script alone doesn’t set the licence of your own artwork or exported coordinates. Check the rights to your inputs separately.
 
-[Blender licensing](https://www.blender.org/about/license/) · [GNU GPL version 3](https://www.gnu.org/licenses/gpl-3.0.html)
+[Blender licensing](https://docs.blender.org/manual/en/latest/getting_started/about/license.html) · [GNU GPL version 3](https://www.gnu.org/licenses/gpl-3.0.html)

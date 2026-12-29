@@ -1,6 +1,6 @@
 # Steamwind & Puffin · Install on Windows
 
-**For your first voyage, get [Puffin-Bundle-0.6.0.zip](https://github.com/Sopwall/Puffin/releases/tag/v0.6.0).** This includes both mods. You supply [Sailwind](https://store.steampowered.com/app/1764530/Sailwind/) 1.0.7 and BepInEx 5. No mod manager is needed.
+**For your first voyage, get [Puffin-Bundle-0.6.0.zip](https://github.com/OatmealBowl/Puffin/releases/tag/v0.6.0).** This includes both mods. You supply [Sailwind](https://store.steampowered.com/app/1764530/Sailwind/) 1.0.7 and BepInEx 5. No mod manager is needed.
 
 ## 1 · Protect your saves
 
@@ -22,7 +22,7 @@ BepInEx/plugins/Puffin/Puffin.dll
 BepInEx/plugins/Puffin/Puffin.bin
 ```
 
-**Separate downloads** work the same way. Install [Steamwind-0.6.0.zip](https://github.com/Sopwall/Steamwind/releases/tag/v0.6.0) first. Add [Puffin-0.6.0.zip](https://github.com/Sopwall/Puffin/releases/tag/v0.6.0) only if you want the launch. Steamwind alone adds no vessel. The SDK is for developers.
+**Separate downloads** work the same way. Install [Steamwind-0.6.0.zip](https://github.com/OatmealBowl/Steamwind/releases/tag/v0.6.0) first. Add [Puffin-0.6.0.zip](https://github.com/OatmealBowl/Puffin/releases/tag/v0.6.0) only if you want the launch. Steamwind alone adds no vessel. The SDK is for developers.
 
 ## 4 · Check before sailing
 

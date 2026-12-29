@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright 2026 Sopwall
+# Copyright 2026 OatmealBowl
 # See LICENSES/Blender.md and LICENSES/GPL.txt
 """Blender background-only construction plan. See Guides/Workshop.md."""
 from pathlib import Path

@@ -1,6 +1,6 @@
 # Steamwind 0.6.0 · Launch builder
 
-**Sopwall · Public Beta · API 1 · Windows x64**
+**OatmealBowl · Public Beta · API 1 · Windows x64**
 
 Build an original single-screw launch from a minimal template or examine two working examples. TV-01 Minnow fits a timber hull. Eider puts a dynamometer and a direct-drive flywheel on a twin-pontoon survey boat. All three use the same nine controls, finite stores, purchase sign and machinery journal. The examples use original procedural geometry and materials. Neither loads with an ordinary Steamwind installation.
 
@@ -8,7 +8,7 @@ Build an original single-screw launch from a minimal template or examine two wor
 
 ## 1 · Gather your own build references
 
-Extract the separate Steamwind-0.6.0.zip and Steamwind-SDK-0.6.0.zip downloads from the [Steamwind release](https://github.com/Sopwall/Steamwind/releases/tag/v0.6.0) into two empty work folders outside the game. The kit includes no game, loader, framework binary, ship library or Puffin code.
+Extract the separate Steamwind-0.6.0.zip and Steamwind-SDK-0.6.0.zip downloads from the [Steamwind release](https://github.com/OatmealBowl/Steamwind/releases/tag/v0.6.0) into two empty work folders outside the game. The kit includes no game, loader, framework binary, ship library or Puffin code.
 
 | Prerequisite | Check |
 |---|---|
@@ -88,10 +88,10 @@ For a Steamwind issue report include the framework, game, loader, PowerShell and
 
 I’d love to see your first ship, or even a single engine instrument. Free independent vessels, instruments, unofficial translations and compatibility patches are welcome, including closed-source projects. Optional donations are fine if everyone can get the complete project free. Please ask me before using Steamwind in a paid project or distributing a modified framework.
 
-When sharing a mod that depends on Steamwind, declare the dependency, credit Steamwind in your documentation and link to the original release. For example, “Powered by [Steamwind](https://github.com/Sopwall/Steamwind/releases/tag/v0.6.0) by Sopwall.” Leave Steamwind.dll out of your ZIP. You can freely mirror a complete, unchanged official download with all documentation and notices. See [Steamwind permissions](LICENSES/Steamwind.md).
+When sharing a mod that depends on Steamwind, declare the dependency, credit Steamwind in your documentation and link to the original release. For example, “Powered by [Steamwind](https://github.com/OatmealBowl/Steamwind/releases/tag/v0.6.0) by OatmealBowl.” Leave Steamwind.dll out of your ZIP. You can freely mirror a complete, unchanged official download with all documentation and notices. See [Steamwind permissions](LICENSES/Steamwind.md).
 
 - The designated code, examples, procedural geometry and example configurations use [MIT](LICENSES/MIT.txt). You can copy, change and sell that code under MIT. Keep the notice with copies or substantial portions. The generator and example ZIPs include it and a separate Steamwind credit.
-- Only the optional [fish](Assets/Minnow.svg), [duck](Assets/Eider.svg) and [compass](Assets/Template.svg) use the [artwork permissions](LICENSES/SDK-Assets.md). For a free project, include the notice, credit Sopwall and describe your changes. Ask first for paid use or a standalone collection. The builder doesn’t copy these automatically.
+- Only the optional [fish](Assets/Minnow.svg), [duck](Assets/Eider.svg) and [compass](Assets/Template.svg) use the [artwork permissions](LICENSES/SDK-Assets.md). For a free project, include the notice, credit OatmealBowl and describe your changes. Ask first for paid use or a standalone collection. The builder doesn’t copy these automatically.
 - The optional [Blender helper](LICENSES/Blender.md) includes its source and the [GNU GPL](LICENSES/GPL.txt). Its terms are separate.
 
 [File map](FILE-LICENCES.json) · [Third-party credits](THIRD-PARTY-NOTICES.md)

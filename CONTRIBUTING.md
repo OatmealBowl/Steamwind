@@ -1,6 +1,6 @@
 # Helping with Steamwind
 
-Please use [Issues](https://github.com/Sopwall/Steamwind/issues/new/choose) for bugs and specific requests. Tell me how to reproduce the problem and include your API, runtime, game and loader versions. A small example helps. For questions and early ideas, try [Discussions](https://github.com/Sopwall/Steamwind/discussions) or the Sailwind community.
+Please use [Issues](https://github.com/OatmealBowl/Steamwind/issues/new/choose) for bugs and specific requests. Tell me how to reproduce the problem and include your API, runtime, game and loader versions. A small example helps. For questions and early ideas, try [Discussions](https://github.com/OatmealBowl/Steamwind/discussions) or the Sailwind community.
 
 If saving goes wrong, stop and keep the original files. See [recovery steps](Documentation/Compatibility.md). Test in a spare career. Remove personal details from logs and keep full saves private.
 

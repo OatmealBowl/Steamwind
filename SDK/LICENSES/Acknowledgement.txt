@@ -1,5 +1,5 @@
-Powered by Steamwind, a steam propulsion framework for Sailwind developed by Sopwall.
+Powered by Steamwind, a steam propulsion framework for Sailwind developed by OatmealBowl.
 Requires Steamwind 0.6.0 (API 1) as a separate installation.
-https://github.com/Sopwall/Steamwind/releases/tag/v0.6.0
+https://github.com/OatmealBowl/Steamwind/releases/tag/v0.6.0
 Includes example code from the Steamwind SDK. See MIT.txt for that code.
 Independent vessel. No endorsement implied.
