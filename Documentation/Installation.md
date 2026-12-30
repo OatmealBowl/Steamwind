@@ -1,12 +1,12 @@
 # Steamwind & Puffin · Install on Windows
 
-**For your first voyage, get [Puffin-Bundle-0.6.1.1.zip](https://github.com/OatmealBowl/Puffin/releases/tag/v0.6.1.1).** This includes both mods. You supply [Sailwind](https://store.steampowered.com/app/1764530/Sailwind/) 1.0.7 and BepInEx 5. No mod manager is needed.
+**For your first voyage, get [Puffin-Bundle-0.6.1.2.zip](https://github.com/OatmealBowl/Puffin/releases/tag/v0.6.1.2).** This includes both mods. You supply [Sailwind](https://store.steampowered.com/app/1764530/Sailwind/) 1.0.7 and BepInEx 5. No mod manager is needed.
 
 ## 1 · Protect your saves
 
 Quit Sailwind and wait for sync. Copy `%USERPROFILE%\AppData\LocalLow\Raw Lion Workshop\Sailwind` and your existing plugins, settings and archives to a dated backup outside the game. Keep every slot and companion file. For a first installation, start in a fresh slot. See [updates](Compatibility.md) for existing installations.
 
-**Updating from 0.6.0 or 0.6.1?** Quit Sailwind and back up your saves, plugins and settings. Extract the ZIP outside the game and replace only `BepInEx/plugins/Puffin/Puffin.dll` in your active profile. Keep Steamwind 0.6.0 and your current career. The old `Puffin.bin` can stay where it is. Puffin now ignores it.
+**Updating from an earlier public beta?** Quit Sailwind and back up your saves, plugins and settings. Extract the ZIP outside the game and replace only `BepInEx/plugins/Puffin/Puffin.dll` in your active profile. Keep Steamwind 0.6.0 and your current career. The old `Puffin.bin` can stay where it is. Puffin now ignores it.
 
 ## 2 · Fit the loader once
 
@@ -23,11 +23,11 @@ BepInEx/plugins/Steamwind/Steamwind.dll
 BepInEx/plugins/Puffin/Puffin.dll
 ```
 
-**Separate downloads** work the same way. Install [Steamwind-0.6.0.zip](https://github.com/OatmealBowl/Steamwind/releases/tag/v0.6.0) first. Add [Puffin-0.6.1.1.zip](https://github.com/OatmealBowl/Puffin/releases/tag/v0.6.1.1) only if you want the launch. Steamwind alone adds no vessel. The SDK is for developers.
+**Separate downloads** work the same way. Install [Steamwind-0.6.0.zip](https://github.com/OatmealBowl/Steamwind/releases/tag/v0.6.0) first. Add [Puffin-0.6.1.2.zip](https://github.com/OatmealBowl/Puffin/releases/tag/v0.6.1.2) only if you want the launch. Steamwind alone adds no vessel. The SDK is for developers.
 
 ## 4 · Check before sailing
 
-At the menu, check the new log for `Steamwind API 1 ready` and, if installed, `Loading [Puffin 0.6.1.1]`. Check for errors afterward. [Resolve problems](Troubleshooting.md) before opening a career.
+At the menu, check the new log for `Steamwind API 1 ready` and, if installed, `Loading [Puffin 0.6.1.2]`. Check for errors afterward. [Resolve problems](Troubleshooting.md) before opening a career.
 
 For your first voyage, start in Aestrin in an unused slot. Buy Puffin at **Siren Song for 90 gold**. Press **F** on the green sign aboard. Save, exit and reopen to verify ownership.
 
