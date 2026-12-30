@@ -1,6 +1,6 @@
 Steamwind runs the fire, boiler, engine and screw aboard Puffin. You can use the same machinery to build your own steamship for Sailwind. This first free public beta, version 0.6.0, includes API 1.
 
-- **Playing Puffin?** The [Puffin bundle](https://github.com/OatmealBowl/Puffin/releases/download/v0.6.1/Puffin-Bundle-0.6.1.zip) includes Steamwind. Install it once and skip the two separate downloads.
+- **Playing Puffin?** The [Puffin bundle](https://github.com/OatmealBowl/Puffin/releases/download/v0.6.1.1/Puffin-Bundle-0.6.1.1.zip) includes Steamwind. Install it once and skip the two separate downloads.
 - **Installing another vessel?** [Steamwind-0.6.0.zip](https://github.com/OatmealBowl/Steamwind/releases/download/v0.6.0/Steamwind-0.6.0.zip) is the runtime. It adds no ship on its own.
 - **Building a ship?** Get the runtime and [Steamwind-SDK-0.6.0.zip](https://github.com/OatmealBowl/Steamwind/releases/download/v0.6.0/Steamwind-SDK-0.6.0.zip). Extract them into separate work folders. The [builder guide](https://github.com/OatmealBowl/Steamwind/blob/main/SDK/README.md) walks you through a starter template, a timber launch called Minnow and a twin-pontoon survey boat called Eider. Eider shows how to add a dynamometer and animate a flywheel.
 

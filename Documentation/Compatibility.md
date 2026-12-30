@@ -1,15 +1,25 @@
 # Compatibility, updates and rollback
 
-**Recommended for Puffin 0.6.1 and Steamwind 0.6.0** · Windows x64, [Sailwind](https://store.steampowered.com/app/1764530/Sailwind/) 1.0.7 (Steam build 27660374, Unity 2019.1.10f1), [BepInEx 5.4.23.5](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.5) with its included HarmonyX 2.9.0. Other game builds, systems and loader versions, including BepInEx 5.4.23.6, remain unverified. An interface check cannot establish full game compatibility.
+**Recommended for Puffin 0.6.1.1 and Steamwind 0.6.0** · Windows x64, [Sailwind](https://store.steampowered.com/app/1764530/Sailwind/) 1.0.7 (Steam build 27660374, Unity 2019.1.10f1), [BepInEx 5.4.23.5](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.5) with its included HarmonyX 2.9.0. Other game builds, systems and loader versions, including BepInEx 5.4.23.6, remain unverified. An interface check cannot establish full game compatibility.
 
 | What you install | Expected behaviour |
 | --- | --- |
 | Steamwind 0.6.0 alone | API 1 loads. No player ship appears until a vessel plugin is installed. |
-| Puffin 0.6.1 with Steamwind 0.6.0 | Matched beta pair. Either the official bundle or the two individual packages will supply it. |
+| Puffin 0.6.1.1 with Steamwind 0.6.0 | Matched beta pair. Either the official bundle or the two individual packages will supply it. |
 | Puffin alone or with Steamwind 0.5.x | Unsatisfied dependency. Install Steamwind 0.6.0 before opening the career. |
 | Multiple versions | Unsupported. Keep one copy of each plugin. Move legacy `FirstLight.dll` and its folder outside the game. |
 
-Steamwind and Puffin have independent versions. Puffin 0.6.1 requires `net.steampacket.steamwind` 0.6.0 or later. A later build satisfying this minimum still needs compatibility checks. The Puffin plugin ID is `net.steampacket.puffin`.
+Steamwind and Puffin have independent versions. Puffin 0.6.1.1 requires `net.steampacket.steamwind` 0.6.0 or later. A later build satisfying this minimum still needs compatibility checks. The Puffin plugin ID is `net.steampacket.puffin`.
+
+## Playing with other mods
+
+**Economy Overhaul 1.3.5** sets its own prices and returns. Check the shop’s offer. In a Siren Song test, the 60 L cask cost 15 Crowns and the shop offered 8 back for the empty. If an older save records ownership without a price, Puffin can use the cask after reload but cannot reconstruct the original deposit.
+
+**Dizzy’s Fixes 0.3.11** can keep `DropBigCratePastOtherCrates` enabled. Aim at the bunker with purchased coal or at the water inlet with a purchased boiler cask or fresh water barrel. Hold Use for a continuous transfer.
+
+**Mod Synchronizer** needs the Puffin and Steamwind plugins. The hull travels inside Puffin.dll. If a log still reports a missing Puffin.bin, check the active profile for a second or older copy of Puffin.
+
+**SailMaster 0.1.0** showed both sails on a reloaded, owned Puffin. Its group commands raised and lowered them and auto-trim moved a jib sheet. The default menu key is F7.
 
 ## Starting a career
 
@@ -19,10 +29,10 @@ A test career from Puffin 0.5.2 continued on the beta. This is limited evidence.
 
 ## Updating an existing pair
 
-**Updating from Puffin 0.6.0?** Quit Sailwind and back up your saves, plugins and settings. Extract the ZIP outside the game. Replace `BepInEx/plugins/Puffin/Puffin.dll` with the new file. Keep `Puffin.bin` and Steamwind 0.6.0 in place. You can continue your career without withdrawing the boat.
+**Updating from 0.6.0 or 0.6.1?** Quit Sailwind and back up your saves, plugins and settings. Extract the ZIP outside the game and replace only `BepInEx/plugins/Puffin/Puffin.dll` in your active profile. Keep Steamwind 0.6.0 and your current career. The old `Puffin.bin` can stay where it is. Puffin now ignores it.
 
 1. Quit fully. Follow the [backup instructions](Installation.md). Verify the backup is readable and includes every slot and its companion mod data. Keep the current game version, product versions, archives and complete loader profile recorded together.
-2. Read both sets of release notes. Verify each ZIP against the SHA-256 for its exact filename. In PowerShell, `Get-FileHash -Algorithm SHA256 -LiteralPath .\Puffin-Bundle-0.6.1.zip` checks the bundle in the current folder. Stop on any mismatch.
+2. Read both sets of release notes. Verify each ZIP against the SHA-256 for its exact filename. In PowerShell, `Get-FileHash -Algorithm SHA256 -LiteralPath .\Puffin-Bundle-0.6.1.1.zip` checks the bundle in the current folder. Stop on any mismatch.
 3. Move the old product folders outside the game. Preserve `BepInEx/config` and all unrelated mods. With the game still shut, [install](Installation.md) the refreshed product folders as units. Use the bundle once or install Steamwind first, then Puffin. Never mix manager and manual copies.
 4. Check the log for the correct versions and any errors before playing. Verify the selected settings. On a disposable career, check ownership, nameboards, cargo, possessions, machinery, lines and refit before saving and after a complete restart. Keep the backup.
 5. If a check fails, stop without saving again. Close Sailwind. Set aside the affected files. Restore the matched pre-update plugin set, settings, entire save folder and corresponding companion data together. Check the game version, then reopen a copy of the original slot. Never load a newly converted slot with older binaries.

@@ -8,9 +8,11 @@
 | --- | --- |
 | No fresh log | Check the Windows x64 BepInEx 5 package, `winhttp.dll` and `doorstop_config.ini` beside `Sailwind.exe`. Use the [loader guide](https://docs.bepinex.dev/articles/user_guide/installation/index.html). |
 | No plugin messages | Look for an extra folder such as `BepInEx/BepInEx` or `BepInEx/plugins/BepInEx`. Extract the archives outside the game and copy just the provided top-level BepInEx folder to the game root. |
-| Missing Steamwind dependency | Check for `Loading [Steamwind: Steam Engine Framework 0.6.0]` and `Steamwind API 1 ready` before `Loading [Puffin 0.6.1]`. A loading line alone does not prove successful initialization. |
-| Duplicate versions or legacy conflict | Close the game. Search all plugin subfolders for `Steamwind.dll`, `Puffin.dll`, `Puffin.bin` and `FirstLight.dll`. Keep one matched pair, with the bank beside Puffin.dll. Move older product folders and the legacy plugin outside the loader. |
-| Missing bank, slot conflict or interface failure | Quit without saving. Verify the ZIP checksums, full product folders, game build and required versions. Test the matched pair in a fresh disposable slot. |
+| Missing Steamwind dependency | Check for `Loading [Steamwind: Steam Engine Framework 0.6.0]` and `Steamwind API 1 ready` before `Loading [Puffin 0.6.1.1]`. A loading line alone does not prove successful initialization. |
+| Duplicate versions or legacy conflict | Close the game. Search all plugin subfolders for `Steamwind.dll`, `Puffin.dll` and `FirstLight.dll`. Keep one matched pair. Move older product folders and the legacy plugin outside the loader. |
+| Missing Puffin.bin | Confirm the log says `Loading [Puffin 0.6.1.1]`. The hull is embedded. Update the active copy of Puffin.dll and check for duplicates. |
+| A paid cask asks you to buy it again | Update Puffin and reload the career. An older purchase can be recovered only if the save recorded ownership. See [other mods](Compatibility.md#playing-with-other-mods). |
+| Slot conflict or interface failure | Quit without saving. Verify the ZIP checksums, full product folders, game build and required versions. Test the matched pair in a fresh disposable slot. |
 | Good log but no ship | Steamwind alone provides machinery. Puffin is a separate plugin. Check both quays at **Siren Song** in Aestrin, especially if a starter occupies the usual berth. Visit **Fort Aestrin** for refits. |
 | Stalled start or missing items | Stop without saving. Preserve the affected files. Check for missing mods and restore the matching backup. Large mod collections can start slowly. Isolate additional mods on fresh test careers only. |
 
