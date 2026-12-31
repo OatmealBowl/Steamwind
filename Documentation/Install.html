@@ -1,19 +1,54 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Install Steamwind &amp; Puffin · Windows</title>
-<style>body{max-width:46rem;margin:3em auto;padding:0 1.3rem;color:#143738;font:16px/1.48 system-ui}h1{font: bold 2rem Georgia;border-bottom:3px double #956835;padding-bottom:8pt}h2{font: bold 1.32rem Georgia;color:#8d4120}a{color:#0e5865}code{overflow-wrap:anywhere}pre{padding:6pt;background:#edf5ee;white-space:pre-wrap}
-@page{margin:.6in}@media print{body{margin:0;padding:0;max-width:none;font:10.5pt/1.26 Arial}h1{font-size:19pt}h2{font-size:13pt}p,pre,h1,h2{margin:0 0 8pt}code,pre{font-size:9.5pt}}</style><body><h1>Steamwind &amp; Puffin · Install on Windows</h1>
-<p><strong>For your first voyage, get <a href="https://github.com/OatmealBowl/Puffin/releases/tag/v0.6.1.2">Puffin-Bundle-0.6.1.2.zip</a>.</strong> This includes both mods. You supply <a href="https://store.steampowered.com/app/1764530/Sailwind/">Sailwind</a> 1.0.7 and BepInEx 5. No mod manager is needed.</p>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install on Windows</title>
+<style>
+:root{color:#182e2c;background:#153c36;font:normal 112%/1.6 'Segoe UI',sans-serif}
+body{margin:auto;max-width:52rem;background:#fff9e9}
+header{padding:.85rem 6%;background:#153c36;color:#f2ca89;letter-spacing:.1em;text-transform:uppercase;font:bold .85rem/2 Georgia,serif;border-bottom:.27rem solid #d7a651}
+main{padding:4% 6% 9%;overflow-wrap:anywhere}
+h1,h2{font:normal clamp(2rem,5vw,3.2rem)/1.1 Georgia,serif;color:#153c36;margin:.3em 0}
+h2{font-size:1.6rem;border-top:1px solid #c5b390;margin-top:1.5em;padding-top:.65em}
+a{color:#00625a;text-underline-offset:.17em}
+img{width:100%;height:auto;display:block;border-radius:2px}
+table{font-size:.95em;text-align:left;border-collapse:collapse}
+th{color:#ffedc7;background:#153c36}
+td,th{padding:.6em;vertical-align:top;border-bottom:1px solid #d6c8a9}
+tr:nth-child(odd) td,code,pre{background:#f3ead3}
+li{padding:.3em 0}
+pre{padding:1em;white-space:pre-wrap}
+@media(max-width:32rem){:root{font-size:95%}main{padding:4%}td,th{padding:.34em}}
+@media print{:root,body{background:white;color:black;font-size:11pt}header,th{color:black}h2{break-after:avoid}tr,img{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header>Steamwind 0.6.1</header>
+<main>
+<h1>Install on Windows</h1>
+<p>Use <strong>Sailwind 1.0.7 on Windows x64</strong> and <strong>BepInEx 5.4.23.5</strong>. GitHub’s source archives omit the runtime plugins. Select the ZIPs in the release assets.</p>
+<table>
+<tr><th>Choose one route</th><th>Contents</th></tr>
+<tr><td><a href="https://github.com/OatmealBowl/Puffin/releases">Puffin-Bundle-0.6.2.zip</a></td><td>Recommended for new players. Includes Puffin and Steamwind.</td></tr>
+<tr><td><a href="https://github.com/OatmealBowl/Puffin/releases">Puffin-Complete-Bundle-0.6.2.zip</a></td><td>Adds Virtual Fireman. Starts in Manual on a clean install.</td></tr>
+<tr><td><a href="https://github.com/OatmealBowl/Steamwind/releases">Steamwind-0.6.1.zip</a></td><td>Framework alone. Install this first if adding individual plugins.</td></tr>
+<tr><td><a href="https://github.com/OatmealBowl/Puffin/releases">Puffin-0.6.2.zip</a></td><td>Launch alone. Requires Steamwind 0.6.1.</td></tr>
+<tr><td>VirtualFireman-0.1.0.zip</td><td>Engineering watch alone. Requires Steamwind 0.6.1. Puffin is optional.</td></tr>
+</table>
 <h2>1 · Protect your saves</h2>
-<p>Quit Sailwind and wait for sync. Copy <code>%USERPROFILE%\AppData\LocalLow\Raw Lion Workshop\Sailwind</code> and your existing plugins, settings and archives to a dated backup outside the game. Keep every slot and companion file. For a first installation, start in a fresh slot. See <a href="Compatibility.md">updates</a> for existing installations.</p>
-<p><strong>Updating from an earlier public beta?</strong> Quit Sailwind and back up your saves, plugins and settings. Extract the ZIP outside the game and replace only <code>BepInEx/plugins/Puffin/Puffin.dll</code> in your active profile. Keep Steamwind 0.6.0 and your current career. The old <code>Puffin.bin</code> can stay where it is. Puffin now ignores it.</p>
+<p>Quit Sailwind and wait for sync. Copy <code>%USERPROFILE%\AppData\LocalLow\Raw Lion Workshop\Sailwind</code> and your plugins, settings and archives to a dated backup outside the game. Include every slot and companion file.</p>
+<p><strong>Updating from an earlier beta?</strong> Keep your career. Update Steamwind and Puffin together. Move old plugin folders outside the active installation first. Preserve configuration and unrelated mods. The launch carries the hull inside Puffin.dll. Follow the <a href="Compatibility.md#updating-an-existing-pair">update and rollback instructions</a>.</p>
 <h2>2 · Fit the loader once</h2>
-<p>In Steam, right-click Sailwind → <strong>Manage → Browse local files</strong>. The game folder contains <code>Sailwind.exe</code>.</p>
-<p>If you already have a working manual loader, skip this step. Otherwise get <strong>BepInEx_win_x64_5.4.23.5.zip</strong> from <a href="https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.5">BepInEx’s release assets</a>. Extract its contents beside <code>Sailwind.exe</code>, including <code>winhttp.dll</code> and <code>doorstop_config.ini</code>. Start to the menu, quit and check for <code>BepInEx/LogOutput.log</code>.</p>
+<p>In Steam, right-click Sailwind → <strong>Manage → Browse local files</strong>. Find <code>Sailwind.exe</code>.</p>
+<p>If you already have a working BepInEx 5 installation, keep it. Otherwise get <strong>BepInEx_win_x64_5.4.23.5.zip</strong> from <a href="https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.5">BepInEx release assets</a>. Extract its contents beside <code>Sailwind.exe</code>, including <code>winhttp.dll</code> and <code>doorstop_config.ini</code>. Start to the menu, quit and check for <code>BepInEx/LogOutput.log</code>.</p>
 <h2>3 · Install one copy</h2>
-<p>Extract the bundle elsewhere. Copy its <strong>BepInEx</strong> folder into the game folder, merging folders. Keep the documents for reference. Check these paths relative to <code>Sailwind.exe</code>.</p>
-<pre>BepInEx/plugins/Steamwind/Steamwind.dll
-BepInEx/plugins/Puffin/Puffin.dll</pre>
-<p><strong>Separate downloads</strong> work the same way. Install <a href="https://github.com/OatmealBowl/Steamwind/releases/tag/v0.6.0">Steamwind-0.6.0.zip</a> first. Add <a href="https://github.com/OatmealBowl/Puffin/releases/tag/v0.6.1.2">Puffin-0.6.1.2.zip</a> only if you want the launch. Steamwind alone adds no vessel. The SDK is for developers.</p>
+<p>Check the ZIP against the SHA-256 shown with its release. Extract it outside the game. Merge the extracted <strong>BepInEx</strong> folder into the game folder. Keep the documentation and notices. When using a managed profile, install there only. Check the resulting paths relative to <code>Sailwind.exe</code> or your active profile.</p>
+<ul><li>Framework · <code>BepInEx/plugins/Steamwind/Steamwind.dll</code></li><li>Launch if selected · <code>BepInEx/plugins/Puffin/Puffin.dll</code></li><li>Watch if selected · <code>BepInEx/plugins/VirtualFireman/VirtualFireman.dll</code></li></ul>
+<p>Use just one copy of each plugin. A bundle already supplies the framework. The SDK is a separate download for shipbuilders.</p>
 <h2>4 · Check before sailing</h2>
-<p>At the menu, check the new log for <code>Steamwind API 1 ready</code> and, if installed, <code>Loading [Puffin 0.6.1.2]</code>. Check for errors afterward. <a href="Troubleshooting.md">Resolve problems</a> before opening a career.</p>
-<p>For your first voyage, start in Aestrin in an unused slot. Buy Puffin at <strong>Siren Song for 90 gold</strong>. Press <strong>F</strong> on the green sign aboard. Save, exit and reopen to verify ownership.</p>
-<p><strong>Before uninstalling, unload and <a href="Withdrawal.md">withdraw Puffin</a> in every affected career.</strong> Direct removal can prevent loading.</p></body></html>
+<p>Start to the menu. Look for <strong>Steamwind API 1 ready</strong> and check for errors after the loading lines. For the launch, check <strong>Puffin 0.6.2</strong>. For engineering assistance, check <strong>Virtual Fireman 0.1.0</strong>. <a href="Troubleshooting.md">Resolve problems</a> before opening a career.</p>
+<p>Steamwind alone adds no ship. For your first trip on Puffin, start in Aestrin in an unused slot. Check both quays at <strong>Siren Song</strong>. Press <strong>F</strong> on the green sign to buy the launch for <strong>90 gold</strong>. Save, exit and reopen to verify ownership.</p>
+<p>Removing Virtual Fireman alone requires no withdrawal. To remove Puffin, unload and <a href="Withdrawal.md">withdraw the launch</a> in every affected career with both Puffin and Steamwind installed. Removing those files first can prevent loading.</p>
+</main>
+</body>
+</html>

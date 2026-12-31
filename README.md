@@ -2,28 +2,28 @@
 
 # Steamwind: Steam Engine Framework
 
-**Sailwind · Free public beta 0.6.0 · API 1**
+**Sailwind · Free public beta 0.6.1 · API 1**
 
 I built Steamwind to run the engine aboard Puffin. If you’ve got a steamship in mind, you can use the same machinery. You choose the hull, fittings and controls. Steamwind handles the fire, boiler, engine and thrust at the screw.
 
-**Just want to sail Puffin?** [Get the Puffin bundle](https://github.com/OatmealBowl/Puffin/releases/download/v0.6.1.2/Puffin-Bundle-0.6.1.2.zip). It already includes Steamwind. Skip the two separate downloads below.
+**Just want to sail Puffin?** [Get the Puffin bundle](https://github.com/OatmealBowl/Puffin/releases). It already includes Steamwind. Skip the two separate downloads below.
 
 ## Choose a download
 
 | File | Who needs it |
 | --- | --- |
-| [Steamwind-0.6.0.zip](https://github.com/OatmealBowl/Steamwind/releases/download/v0.6.0/Steamwind-0.6.0.zip) | Players whose vessel needs Steamwind and developers building against it. The runtime alone adds no ship. |
-| [Steamwind-SDK-0.6.0.zip](https://github.com/OatmealBowl/Steamwind/releases/download/v0.6.0/Steamwind-SDK-0.6.0.zip) | Shipbuilders. Get the runtime above too. The SDK contains a template, examples, tools and guides. |
+| [Steamwind-0.6.1.zip](https://github.com/OatmealBowl/Steamwind/releases) | Players whose vessel needs Steamwind and developers building against it. The runtime alone adds no ship. |
+| [Steamwind-SDK-0.6.1.zip](https://github.com/OatmealBowl/Steamwind/releases) | Shipbuilders. Get the runtime above too. The SDK contains a template, examples, tools and guides. |
 
-[Release notes](https://github.com/OatmealBowl/Steamwind/releases/tag/v0.6.0) · [Checksums](https://github.com/OatmealBowl/Steamwind/releases/download/v0.6.0/SHA256SUMS.txt) · [Installation](Documentation/Installation.md) · [Updating](Documentation/Compatibility.md)
+[Release notes](RELEASE.md) · [Downloads and checksums](https://github.com/OatmealBowl/Steamwind/releases) · [Installation](Documentation/Installation.md) · [Updating](Documentation/Compatibility.md)
 
-GitHub’s source archives omit the runtime.
+Check the **Assets** under the 0.6.1 release. GitHub’s source archives omit the runtime.
 
 ## Install Steamwind
 
 1. Use **Sailwind 1.0.7 on Windows x64** with [BepInEx 5.4.23.5](Documentation/Installation.md) installed separately. Quit and back up your save folder, plugins and settings.
 2. Extract the runtime ZIP outside the game. Merge its `BepInEx` folder into the folder containing `Sailwind.exe`. Keep just one copy of `BepInEx/plugins/Steamwind/Steamwind.dll`.
-3. At the menu, check `BepInEx/LogOutput.log` for `Steamwind API 1 ready` and any later errors. Follow your vessel’s instructions and start a fresh career.
+3. At the menu, check `BepInEx/LogOutput.log` for `Steamwind API 1 ready` and any later errors. Follow your vessel’s update instructions for an existing career. Use a fresh slot for your first installation.
 
 > **Keep Steamwind installed while a vessel or career needs it.** For Puffin, unload her and [complete withdrawal](Documentation/Withdrawal.md) in every affected slot with both mods installed. Removing files first can break loading. Withdrawal gives no refund.
 
@@ -37,11 +37,15 @@ GitHub’s source archives omit the runtime.
 
 API 1 covers registration, hull construction, controls, propulsion and effects. Single-screw designs can use its save support. Check the runtime and API versions separately and retest your ship when either changes during the beta. As the vessel author you’ll handle identity, ownership and safe removal.
 
+## Optional engineering assistance
+
+The [engineering watch guide](SDK/Guides/EngineeringWatch.md) shows how to report fitted equipment, provide validated commands and offer extra orders on a compatible vessel. Steamwind works with the watch switched off or absent. Ship authors can use the SDK without installing [Virtual Fireman](https://github.com/OatmealBowl/Virtual-Fireman).
+
 ## Share what you build
 
 Free vessels, custom instruments and independent patches are welcome, including closed-source projects. List Steamwind as a separate dependency and leave its DLL out of your download. Credit it and link to the original release in your documentation. A short line like this works.
 
-> Powered by [Steamwind](https://github.com/OatmealBowl/Steamwind/releases/tag/v0.6.0), a steam propulsion framework for Sailwind by OatmealBowl.
+> Powered by [Steamwind](https://github.com/OatmealBowl/Steamwind/releases), a steam propulsion framework for Sailwind by OatmealBowl.
 
 The runtime is permanently free and its source stays private. Optional donations are fine if everyone can get the full project for free. Ask me first for paid projects or to distribute a modified framework. The [SDK file map](SDK/FILE-LICENCES.json) identifies the MIT-licensed examples, separate artwork and optional GPL Blender helper. Keep their respective notices. [Permissions](LICENSE.md) · [Acknowledgements and third-party notices](THIRD-PARTY-NOTICES.md)
 

@@ -20,8 +20,8 @@ if($Eider){
  $Scene=248
  $title='TV-01 Minnow'
 }else{
- if($Name -in 'Steamwind','Puffin','Minnow','Eider','BepInEx','Assembly_CSharp' -or $Name -cmatch '^[a-z]'){throw 'Choose an original assembly name starting with a capital letter.'}
- if($Id -cnotmatch '^[a-z][a-z0-9._-]{2,95}$' -or $Id.EndsWith('.') -or $Id.Contains('..') -or $Id -in ('example.works.minnow','example.works.eider','net.steampacket.puffin','net.steampacket.steamwind')){throw 'Use an original lowercase plugin ID, such as example.local.skiff.'}
+ if($Name -in 'Steamwind','Puffin','VirtualFireman','Minnow','Eider','BepInEx','Assembly_CSharp' -or $Name -cmatch '^[a-z]'){throw 'Choose an original assembly name starting with a capital letter.'}
+ if($Id -cnotmatch '^[a-z][a-z0-9._-]{2,95}$' -or $Id.EndsWith('.') -or $Id.Contains('..') -or $Id -in ('example.works.minnow','example.works.eider','net.steampacket.puffin','net.steampacket.virtualfireman','net.steampacket.steamwind')){throw 'Use an original lowercase plugin ID, such as example.local.skiff.'}
  $title=$Name
 }
 $path=$ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($Project)

@@ -53,7 +53,7 @@ Note how you operated the controls, whether by hand, by raycast or by calling th
 
 | Symptom | Check |
 |---|---|
-| No plugin | BepInEx version, one copy each, Steamwind 0.6.0 and the four packaged files (the DLL, Launch.json, MIT.txt and Acknowledgement.txt) in one directory. |
+| No plugin | BepInEx version, one copy each, Steamwind 0.6.1 and the four packaged files (the DLL, Launch.json, MIT.txt and Acknowledgement.txt) in one directory. |
 | No registration | Read the first exception. Check scene collision, exact JSON field names, project ID, host readiness and current game APIs. Do not change the ID on an owned career. |
 | No purchase | Confirm funds are in gold. The name on the definition is metadata. Actual position comes from `Client.cs`. |
 | Dead keys | Own and board the launch. Check wakefulness, loading, yard state and orientation. The host denies drive while inverted. |

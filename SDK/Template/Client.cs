@@ -9,7 +9,7 @@ using UnityEngine;
 namespace Launches.__ASSEMBLY__ {
 
 [BepInPlugin(Identity, "__TITLE__", "0.1.0")]
-[BepInDependency("net.steampacket.steamwind", "0.6.0")]
+[BepInDependency("net.steampacket.steamwind", "0.6.1")]
 public sealed class Client : BaseUnityPlugin {
     public const string Identity = "__ID__";
     public SteamLaunch Vessel { get; private set; }

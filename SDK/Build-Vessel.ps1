@@ -14,8 +14,9 @@ $Managed=(Resolve-Path -LiteralPath $Managed).Path
 $Core=(Resolve-Path -LiteralPath $Core).Path
 $Steamwind=(Resolve-Path -LiteralPath $Steamwind).Path
 $name=[IO.File]::ReadAllText("$root/Assembly.txt").Trim()
-if($name -cnotmatch '^[A-Za-z][A-Za-z0-9_]{1,35}$' -or $name -in 'Steamwind','Puffin','BepInEx'){throw 'Check Assembly.txt'}
+if($name -cnotmatch '^[A-Za-z][A-Za-z0-9_]{1,35}$' -or $name -in 'Steamwind','Puffin','VirtualFireman','BepInEx'){throw 'Check Assembly.txt'}
 $drawing=[IO.File]::ReadAllText("$root/Launch.json") |ConvertFrom-Json -AsHashtable
+if($drawing.Id -in 'net.steampacket.puffin','net.steampacket.steamwind','net.steampacket.virtualfireman'){throw 'Choose an original plugin ID.'}
 if(!$drawing.Id -or $drawing.Api -ne 1 -or $drawing.Scene -notin 1..254){throw 'Invalid identity, API or scene. Check Launch.json.'}
 & "$PSScriptRoot/Tools/Check-Scene.ps1" -Scene $drawing.Scene -Slots $drawing.Slots -Id $drawing.Id
 $list="$root/RequiredMounts.txt"
@@ -31,15 +32,19 @@ foreach($socket in $mounts){
 }
 $client=[IO.File]::ReadAllText("$root/Client.cs")
 if(!$client.Contains('"'+$drawing.Id+'"')){throw 'Client and definition IDs must agree.'}
-if($client -match 'BepInDependency\s*\(\s*"net\.steampacket\.steamwind"\s*,\s*"(\d+\.\d+\.\d+)"' -and [version]$Matches[1] -lt [version]'0.6.0'){
- throw 'Update the Steamwind dependency in Client.cs to 0.6.0 and review the API guide before rebuilding.'
+if($client -match 'BepInDependency\s*\(\s*"net\.steampacket\.steamwind"\s*,\s*"(\d+\.\d+\.\d+)"' -and [version]$Matches[1] -lt [version]'0.6.1'){
+ throw 'Update the Steamwind dependency in Client.cs to 0.6.1 and review the API guide before rebuilding.'
 }
 foreach($lib in "$Managed/Assembly-CSharp.dll","$Managed/UnityEngine.CoreModule.dll","$Managed/Crest.dll","$Core/BepInEx.dll","$Core/0Harmony.dll",$Steamwind){
  if(!(Test-Path -LiteralPath $lib -PathType Leaf)){throw "Reference missing $lib"}
 }
 $version=[Reflection.AssemblyName]::GetAssemblyName($Steamwind)
-if($version.Name -cne 'Steamwind' -or $version.Version -lt [version]'0.6.0.0'){throw 'Reference Steamwind.dll from Steamwind 0.6.0 or later.'}
-if($version.Version -ne [version]'0.6.0.0'){Write-Warning 'This kit was tested with Steamwind 0.6.0. Recheck API and save compatibility.'}
+if($version.Name -cne 'Steamwind' -or $version.Version -lt [version]'0.6.0.0'){throw 'Reference Steamwind.dll from Steamwind 0.6.1 or later.'}
+if($version.Version -ne [version]'0.6.0.0'){Write-Warning 'This kit was tested with Steamwind 0.6.1. Recheck API and save compatibility.'}
+$file=[Diagnostics.FileVersionInfo]::GetVersionInfo($Steamwind)
+if([version]::new($file.FileMajorPart,$file.FileMinorPart,$file.FileBuildPart,$file.FilePrivatePart) -lt [version]'0.6.1.0'){
+ throw 'Use Steamwind 0.6.1 or later. Older runtimes share the same assembly identity but lack the engineering watch.'
+}
 $compiler=@(dotnet --list-sdks | ForEach-Object {
  if($_ -match '^(\d+\.\d+\.\d+) \[(.+)\]$' -and [version]$Matches[1] -ge [version]'8.0.100'){
   $candidate=Join-Path $Matches[2] "$($Matches[1])/Roslyn/bincore/csc.dll"
@@ -65,7 +70,7 @@ foreach($notice in 'MIT.txt','Acknowledgement.txt'){
  Copy-Item -LiteralPath "$PSScriptRoot/LICENSES/$notice" -Destination $folder
 }
 if($Bench){
- & dotnet $compiler @arguments /target:exe "/out:$build/Bench.exe" "$PSScriptRoot/Tools/Bench.cs" "$PSScriptRoot/Tools/TwinDriver.cs" "$root/Outfit.cs" "/main:Survey" | Out-Host
+ & dotnet $compiler @arguments /target:exe "/out:$build/Bench.exe" "$PSScriptRoot/Tools/Bench.cs" "$PSScriptRoot/Tools/TwinDriver.cs" "$PSScriptRoot/Tools/EngineeringWatch.cs" "$root/Outfit.cs" "/main:Survey" | Out-Host
  if($LASTEXITCODE){throw 'Bench compilation failed'}
  & "$build/Bench.exe" $Steamwind $Managed $Core $folder @mounts |ForEach-Object {Write-Host $_}
  if($LASTEXITCODE){throw 'Offline machinery test failed. Check temperatures, inventory and boiler calibration.'}

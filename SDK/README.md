@@ -1,14 +1,16 @@
-# Steamwind 0.6.0 · Launch builder
+# Steamwind 0.6.1 · Launch builder
 
 **OatmealBowl · Public Beta · API 1 · Windows x64**
 
 Build an original single-screw launch from a minimal template or examine two working examples. TV-01 Minnow fits a timber hull. Eider puts a dynamometer and a direct-drive flywheel on a twin-pontoon survey boat. All three use the same nine controls, finite stores, purchase sign and machinery journal. The examples use original procedural geometry and materials. Neither loads with an ordinary Steamwind installation.
 
-[API reference](API.md) · [Minnow](Minnow/README.md) · [Eider](Eider/README.md) · [Dock trial](Guides/DockTrial.md) · [Workshop](Guides/Workshop.md) · [Authoring and recovery](Guides/Authoring.md)
+[API reference](API.md) · [Engineering orders](Guides/EngineeringWatch.md) · [Minnow](Minnow/README.md) · [Eider](Eider/README.md) · [Dock trial](Guides/DockTrial.md) · [Workshop](Guides/Workshop.md) · [Authoring and recovery](Guides/Authoring.md)
+
+Steamwind 0.6.1 adds an optional engineering watch to each example. With Virtual Fireman installed, board your launch and press F9. Without it, work the controls by hand. Both use the same plant and finite stores.
 
 ## 1 · Gather your own build references
 
-Extract the separate Steamwind-0.6.0.zip and Steamwind-SDK-0.6.0.zip downloads from the [Steamwind release](https://github.com/OatmealBowl/Steamwind/releases/tag/v0.6.0) into two empty work folders outside the game. The kit includes no game, loader, framework binary, ship library or Puffin code.
+Extract the separate Steamwind-0.6.1.zip and Steamwind-SDK-0.6.1.zip downloads from the [Steamwind release](https://github.com/OatmealBowl/Steamwind/releases) into two empty work folders outside the game. The kit includes no game, loader, framework binary, ship library or Puffin code.
 
 | Prerequisite | Check |
 |---|---|
@@ -17,7 +19,7 @@ Extract the separate Steamwind-0.6.0.zip and Steamwind-SDK-0.6.0.zip downloads f
 | .NET Framework 4.8 on Windows | Runs the optional `-Bench` console executable. |
 | Sailwind 1.0.7 | Steam build 27660374, Unity 2019.1.10f1. Keep your entire `Sailwind_Data\Managed` directory intact, including Assembly-CSharp, Crest, UnityEngine modules and framework libraries. |
 | BepInEx 5.4.23.5 | Use the profile's `BepInEx\core`, including BepInEx.dll and 0Harmony.dll (HarmonyX). Use the [Windows x64 loader](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.5). |
-| Steamwind 0.6.0 | Use `BepInEx\plugins\Steamwind\Steamwind.dll` from the runtime ZIP. No second ship is required. |
+| Steamwind 0.6.1 | Use `BepInEx\plugins\Steamwind\Steamwind.dll` from the runtime ZIP. No second ship is required. |
 | Blender | Optional. The [workshop](Guides/Workshop.md) explains how to create a blank metric plan and round-trip mount coordinates. |
 
 Open PowerShell 7 **in the extracted SDK folder**. Replace the three illustrative paths with the actual locations on your machine. These paths are read-only inputs.
@@ -26,7 +28,7 @@ Open PowerShell 7 **in the extracted SDK folder**. Replace the three illustrativ
 $refs = @{
   Managed   = 'D:\Sandbox\Sailwind\Sailwind_Data\Managed'
   Core      = 'D:\Sandbox\Loader\BepInEx\core'
-  Steamwind = 'D:\Sandbox\Steamwind-0.6.0\BepInEx\plugins\Steamwind\Steamwind.dll'
+  Steamwind = 'D:\Sandbox\Steamwind-0.6.1\BepInEx\plugins\Steamwind\Steamwind.dll'
 }
 $refs.Values | ForEach-Object { Resolve-Path -LiteralPath $_ }
 ```
@@ -77,7 +79,7 @@ Every build writes a unique `build\<id>` directory in its project. The manual ZI
 | Symptom | Action |
 |---|---|
 | Script or compiler unavailable | Verify the archive’s origin and checksum. Use a trusted local extraction permitted by your script policy. Check PowerShell 7, the full SDK on PATH and .NET Framework for the bench. |
-| Missing assembly or type | Supply the whole matching Managed and core folders, and the runtime release DLL. Check Steamwind 0.6.0 in both the client dependency and assembly. |
+| Missing assembly or type | Supply the whole matching Managed and core folders, and the runtime release DLL. Check the dependency and file version 0.6.1.0. Assembly identity remains 0.6.0.0. |
 | Existing project or missing mount | Rebuild the existing directory or generate into a fresh one. Check case, the required list, equipment and the C# lookup together. |
 | No archive or bench failure | Read the first compiler or model message. Restore the stock calibration, build once and change one field at a time. Confirm fuel, feed headroom and the pressure target. |
 | Registration or save failure | Quit without saving. Reinstall the exact matching plugins and restore the complete backup. Never reassign an owned ID or slot. See the [dock checklist](Guides/DockTrial.md). |
@@ -88,7 +90,7 @@ For a Steamwind issue report include the framework, game, loader, PowerShell and
 
 I’d love to see your first ship, or even a single engine instrument. Free independent vessels, instruments, unofficial translations and compatibility patches are welcome, including closed-source projects. Optional donations are fine if everyone can get the complete project free. Please ask me before using Steamwind in a paid project or distributing a modified framework.
 
-When sharing a mod that depends on Steamwind, declare the dependency, credit Steamwind in your documentation and link to the original release. For example, “Powered by [Steamwind](https://github.com/OatmealBowl/Steamwind/releases/tag/v0.6.0) by OatmealBowl.” Leave Steamwind.dll out of your ZIP. You can freely mirror a complete, unchanged official download with all documentation and notices. See [Steamwind permissions](LICENSES/Steamwind.md).
+When sharing a mod that depends on Steamwind, declare the dependency, credit Steamwind in your documentation and link to the original release. For example, “Powered by [Steamwind](https://github.com/OatmealBowl/Steamwind/releases) by OatmealBowl.” Leave Steamwind.dll out of your ZIP. You can freely mirror a complete, unchanged official download with all documentation and notices. See [Steamwind permissions](LICENSES/Steamwind.md).
 
 - The designated code, examples, procedural geometry and example configurations use [MIT](LICENSES/MIT.txt). You can copy, change and sell that code under MIT. Keep the notice with copies or substantial portions. The generator and example ZIPs include it and a separate Steamwind credit.
 - Only the optional [fish](Assets/Minnow.svg), [duck](Assets/Eider.svg) and [compass](Assets/Template.svg) use the [artwork permissions](LICENSES/SDK-Assets.md). For a free project, include the notice, credit OatmealBowl and describe your changes. Ask first for paid use or a standalone collection. The builder doesn’t copy these automatically.

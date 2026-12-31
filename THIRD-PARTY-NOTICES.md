@@ -1,6 +1,6 @@
 # Credits and independent software
 
-OatmealBowl · 0.6.0
+OatmealBowl · 0.6.1
 
 This is an unofficial [Sailwind](https://store.steampowered.com/app/1764530/Sailwind/) mod. No endorsement by Raw Lion Workshop, the tool authors or the recordists is implied.
 

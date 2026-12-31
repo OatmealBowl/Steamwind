@@ -99,6 +99,16 @@ static class Survey {
             Console.WriteLine($"Whistle test on a copy: {kg*1000:F2} g in 0.1 s with admission isolated.");
         }
         CheckMains(d.Boiler);
+        var twin=new SampleVessel.EngineeringWatch("example.check/twin",d.Boiler);
+        var station=twin.Station;
+        Require(station.Read(0).Id=="port" && station.Read(1).Id=="starboard"
+            && station.Recipes[0].Available(station)
+            && (station.Read(1).Equipment&Equipment.Mechanical)==0,"Watch equipment and preset");
+        Require(!station.TryOrder(0,EngineeringCommand.Ignite),"Out-of-step call");
+        twin.Step(true,false,false,.02,0,1);
+        var reload=new SampleVessel.EngineeringWatch(station.Key,d.Boiler,twin.Plant.Save());
+        Require(reload.Station.HeldByOperator && !reload.Plant.Shaft(0).Armed,"Watch isolation");
+        Console.WriteLine("PASS engineering equipment, optional preset and isolated watch restart");
         Console.WriteLine("PASS registration, mounts, warmup, load, restart record and two-shaft bench");
     }
 

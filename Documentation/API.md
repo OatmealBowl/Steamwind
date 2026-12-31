@@ -1,16 +1,24 @@
 # Steamwind · API 1
 
-**Steamwind 0.6.0 · Public Beta · OatmealBowl**
+**Steamwind 0.6.1 · Public Beta · OatmealBowl**
 
-Steamwind 0.6.0 is a BepInEx 5 library for original steam vessels. Installing it alone registers no boats. A vessel plugin supplies its definition and geometry. The framework provides a boiler simulation, validated registration, native hull construction, propulsion, ownership and an optional single-screw save lifecycle. No Puffin model, purchase, supply pack or client code ships inside Steamwind. Treat API 1 as a beta interface.
+Steamwind 0.6.1 is a BepInEx 5 library for original steam vessels. Installing it alone registers no boats. A vessel plugin supplies its definition and geometry. The framework provides a boiler simulation, validated registration, native hull construction, propulsion, ownership and an optional single-screw save lifecycle. No Puffin model, purchase, supply pack or client code ships inside Steamwind. Treat API 1 as a beta interface.
 
-Get Steamwind-SDK-0.6.0.zip separately from the [GitHub release](https://github.com/OatmealBowl/Steamwind/releases/tag/v0.6.0). Extract it away from the game for the launch template, TV-01 Minnow, Eider, offline tests, measurement tools and authoring guides. The reference assembly is the runtime’s own `BepInEx/plugins/Steamwind/Steamwind.dll`. The SDK contains no second copy. The snippets here can also be used on their own.
+Get Steamwind-SDK-0.6.1.zip separately from the [GitHub release](https://github.com/OatmealBowl/Steamwind/releases). Extract it away from the game for the launch template, TV-01 Minnow, Eider, offline tests, measurement tools and authoring guides. The reference assembly is the runtime’s own `BepInEx/plugins/Steamwind/Steamwind.dll`. The SDK contains no second copy. The snippets here can also be used on their own.
+
+## Optional engineering watch
+
+Version 0.6.1 adds the engineering watch to API 1. The plugin and file versions advance while the assembly identity stays 0.6.0.0. Existing API 1 clients can keep binding. The definition schema and existing single-plant and unsigned network save records are unchanged. Declare a 0.6.1 dependency when compiling against the new members.
+
+SteamLaunch publishes a PlantWatch after StartWatch. A custom vessel can use a NetworkWatch or implement WatchStation directly. Read per-boiler capabilities and use TryOrder only during an authorized tick. Preserve emergency isolation, operator input and the vessel’s own journal. Keep navigation and propulsion with the player. Virtual Fireman is optional. See Guides/EngineeringWatch.md and Tools/EngineeringWatch.cs in the separate SDK for the command table and a two-boiler example with an order preset.
+
+For a vessel whose own plugin implements the whole plant, set `VesselDefinition.ExternalMachinery=true` in 0.6.1. Leave `Boiler`, `Boilers`, `Engines`, `SurfaceCondenser` and `FeedDrive` at their empty or false defaults. Normal registration and slot checks still apply. Both built-in commissioning paths reject this definition. The host implements its own simulation, controls, inventory, saves and safety checks and may publish a `WatchStation`. The flag creates no drive and loads no external code.
 
 ## Compatibility and scope
 
 | Layer | Contract |
 |---|---|
-| Package and loader | Target Steamwind 0.6.0, assembly 0.6.0.0, on Windows Sailwind 1.0.7 (Steam build 27660374), Unity 2019.1.10f1 and BepInEx 5.4.23.5. Install the standalone runtime before dependent vessels. |
+| Package and loader | Target Steamwind 0.6.1, assembly 0.6.0.0, on Windows Sailwind 1.0.7 (Steam build 27660374), Unity 2019.1.10f1 and BepInEx 5.4.23.5. Install the standalone runtime before dependent vessels. |
 | Vessel API | `FleetRegistry.Version` and the definition’s `Api` are both **1**. Use a hard plugin dependency and recompile and test on updates. A dependency floor permits newer binaries without proving their behaviour. Version 0.x carries no general binary or save compatibility guarantee. |
 | Save format | `Schema` belongs to the vessel author. Keep it independent of the package and API numbers. Record the exact calibration and installed equipment. Test migrations on duplicate careers. |
 | Extension points | Use the documented public members of `Steamwind` and `Kettle` for definitions, hulls, launch lifecycle, machinery, loads, audio, supplies, equipment and journals. Client code owns inputs, assets, yard integration, native rigging and removal. |
@@ -18,11 +26,11 @@ Get Steamwind-SDK-0.6.0.zip separately from the [GitHub release](https://github.
 
 API 1 began in 0.4 with the registry, native hull and machinery networks. Version 0.5 added the single-screw launch lifecycle and native world-shift handling. Version 0.6 retains API 1 and adds Eider, the separate developer kit and stricter reference checks. No API 1 members are marked deprecated in this kit. The beta practice is to document replacements in the changelog and mark obsolete members in code where practical. Check for compiler warnings, rebuild against the target assembly and run a cold restart test before upgrading. An incompatible definition contract requires a new API number.
 
-Declare Steamwind 0.6.0 separately. Free independent ships and extensions can be closed source. Credit Steamwind in your docs and link to the [release](https://github.com/OatmealBowl/Steamwind/releases/tag/v0.6.0). Ask OatmealBowl before paid use of Steamwind. The separate SDK includes the permissions and file map. Code examples here use MIT.
+Declare Steamwind 0.6.1 separately. Free independent ships and extensions can be closed source. Credit Steamwind in your docs and link to the [release](https://github.com/OatmealBowl/Steamwind/releases). Ask OatmealBowl before paid use of Steamwind. The separate SDK includes the permissions and file map. Code examples here use MIT.
 
 ## Build a launch
 
-Compile against your own game's `Sailwind_Data/Managed` (including the Unity engine modules, Crest and Assembly-CSharp), the loader's `BepInEx/core` and the Steamwind DLL from the package. The SDK README gives a clean build command. Ship your original plugin, definition, authorised assets, acknowledgements and applicable notices. Keep Steamwind separate. Declare `[BepInDependency("net.steampacket.steamwind", "0.6.0")]` on a BepInEx plugin with its own stable ID. Check `EngineRoom.Supported` before creating objects. Log `EngineRoom.Diagnostic` and stop if unsupported. Never use a valued career to develop a boat. The loader probes the required host interfaces. A warning for an unfamiliar build means compatibility still needs a real game trial.
+Compile against your own game's `Sailwind_Data/Managed` (including the Unity engine modules, Crest and Assembly-CSharp), the loader's `BepInEx/core` and the Steamwind DLL from the package. The SDK README gives a clean build command. Ship your original plugin, definition, authorised assets, acknowledgements and applicable notices. Keep Steamwind separate. Declare `[BepInDependency("net.steampacket.steamwind", "0.6.1")]` on a BepInEx plugin with its own stable ID. Check `EngineRoom.Supported` before creating objects. Log `EngineRoom.Diagnostic` and stop if unsupported. Never use a valued career to develop a boat. The loader probes the required host interfaces. A warning for an unfamiliar build means compatibility still needs a real game trial.
 
 [Example.json](Example.json), under MIT like the code examples, describes a hypothetical launch. The following minimal example shows how to register it and supply a deck. Supply original visuals, a safe surveyed berth and a control station before navigating. The example does not make a complete playable vessel. Place Example.json beside the compiled Courier.dll. Slot 240 and the chart position are illustrative. Never run this sketch with another example at the same berth. Choose an original ID, surveyed berth and free range before starting a new project.
 
@@ -34,7 +42,7 @@ using System.IO;
 using UnityEngine;
 
 [BepInPlugin("example.works.courier","Courier","0.1.0")]
-[BepInDependency("net.steampacket.steamwind","0.6.0")]
+[BepInDependency("net.steampacket.steamwind","0.6.1")]
 public sealed class Courier : BaseUnityPlugin {
     SteamLaunch boat;
     IEnumerator Start() {

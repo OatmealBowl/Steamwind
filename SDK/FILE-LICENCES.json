@@ -14,6 +14,7 @@
     "FILE-LICENCES.json": "Steamwind documentation",
     "Guides/Authoring.md": "Steamwind documentation + MIT for code blocks",
     "Guides/DockTrial.md": "Steamwind documentation + MIT for code blocks",
+    "Guides/EngineeringWatch.md": "Steamwind documentation + MIT for code blocks",
     "Guides/Workshop.md": "Steamwind documentation + MIT for code blocks",
     "LICENSES/Acknowledgement.txt": "Notice / terms, retain verbatim",
     "LICENSES/Blender.md": "Notice / terms, retain verbatim",
@@ -34,14 +35,15 @@
     "Template/Parts.cs": "MIT",
     "Tools/Bench.cs": "MIT",
     "Tools/Check-Scene.ps1": "MIT",
+    "Tools/EngineeringWatch.cs": "MIT",
     "Tools/Markers.py": "GPL-3.0-or-later",
     "Tools/Recorder.cs": "MIT",
     "Tools/Track.ps1": "MIT",
     "Tools/TwinDriver.cs": "MIT"
   },
   "notices": {
-    "MIT": "LICENSES/MIT.txt",
     "GPL-3.0-or-later": "LICENSES/GPL.txt",
+    "MIT": "LICENSES/MIT.txt",
     "SDK-Assets": "LICENSES/SDK-Assets.md",
     "Steamwind documentation": "LICENSES/Steamwind.md"
   }

@@ -1,7 +1,5 @@
-# Steamwind · On the drawing board
+# Steamwind · Looking ahead
 
-My first priority is making sure a ship still works when you reopen a career or update the game. Reports about stability, machinery behaviour and vessel registration are particularly helpful.
+I’m interested in reports about custom equipment, keeping vessels compatible and restoring older saves. If you build against the SDK, tell me which controls and instruments you needed.
 
-Other steamships may call for different machinery or more shipyard options. I’d also like to try a **Virtual Fireman** that could take a watch at the furnace. I haven’t set a timetable for any of these ideas.
-
-[Suggest an API improvement](https://github.com/OatmealBowl/Steamwind/issues/new/choose) · [Discuss a design](https://github.com/OatmealBowl/Steamwind/discussions)
+[Suggest an improvement](https://github.com/OatmealBowl/Steamwind/issues/new/choose) · [Discussions](https://github.com/OatmealBowl/Steamwind/discussions)

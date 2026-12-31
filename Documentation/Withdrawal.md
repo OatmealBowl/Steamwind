@@ -2,6 +2,8 @@
 
 **Withdrawal permanently surrenders Puffin, fitted equipment and machinery stores without reimbursement.** Leave the plugins installed for a break. Direct removal while owning Puffin can stop the save loading.
 
+**Removing just Virtual Fireman?** Skip withdrawal. Quit and move only the VirtualFireman add-on folder out of the active installation. Leave Puffin and Steamwind in place.
+
 ## Complete this in every affected slot
 
 1. With the game shut, make and check a [full backup](Installation.md). Keep both plugins installed until you have cleared every affected career. If a slot cannot be opened, restore the matching setup before attempting removal.

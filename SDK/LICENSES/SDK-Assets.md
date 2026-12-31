@@ -1,4 +1,4 @@
-# Steamwind SDK artwork permissions · 0.6.0
+# Steamwind SDK artwork permissions · 0.6.1
 
 I’m OatmealBowl. Feel free to use, modify and share these livery motifs as part of your own free projects, including closed-source ones. Optional donations are fine as long as the complete project remains freely available to everyone.
 

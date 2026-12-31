@@ -1,5 +1,16 @@
 # Steamwind · Changes
 
+## 0.6.1 · Engineering controls · API 1
+
+- Ships can expose their fitted machinery to optional engineering assistance. The host still validates commands and controls safety.
+- The SDK adds equipment discovery, individual boiler selection, order examples and a guide to connecting custom machinery.
+- Compatible ships can allow an existing engineering order to continue ashore with the drive isolated. New orders still require boarding.
+- Steamwind works independently. You can run it without Puffin or Virtual Fireman.
+
+## Earlier releases
+
+These notes describe earlier releases. Use the [current installation guide](Documentation/Installation.md) for this version.
+
 ## 0.6.0 · First public beta · API 1
 
 - Register your own vessel, connect controls and simulate a boiler, shaft and screw. Single-screw designs can use the framework’s save support.

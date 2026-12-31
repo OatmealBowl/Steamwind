@@ -25,7 +25,8 @@ body:
     attributes:
       label: "How did you install?"
       options:
-        - "Official Puffin bundle"
+        - "Standard Puffin Bundle"
+        - "Puffin Complete Bundle"
         - "Separate ZIPs"
         - "Steamwind runtime alone"
         - "Developer kit or example build"
